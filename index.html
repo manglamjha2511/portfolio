@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manglam Jha | Web Developer Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>Manglam Jha</h1>
+        <p>Web Development Intern &amp; Aspiring Frontend Developer</p>
+      </div>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" type="button">Dark Mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Crect width='120' height='120' fill='%232563eb'/%3E%3Ctext x='60' y='74' text-anchor='middle' font-family='Arial' font-size='44' font-weight='700' fill='%23fff'%3EMJ%3C/text%3E%3C/svg%3E" alt="Monogram avatar MJ for Manglam Jha">
+        <div class="about-text">
+          <p>Hello! I am Manglam Jha, a Web Development Winter Intern building strong foundations in modern web technologies. I enjoy turning ideas into clean, accessible, and well-structured web pages using semantic HTML5.</p>
+          <p><strong>Focus:</strong> Standards-compliant markup, web accessibility, and responsive page structure.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML5 &amp; Semantic Markup</li>
+        <li>CSS3 &amp; Page Layout</li>
+        <li>Responsive Web Design</li>
+        <li>Web Accessibility (Alt Text &amp; Labels)</li>
+        <li>Git &amp; GitHub Basics</li>
+        <li>Visual Studio Code</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <table class="projects-grid">
+        <tr>
+          <td>
+            <article class="project-card">
+              <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='120'%3E%3Crect width='300' height='120' fill='%231e3a8a'/%3E%3Crect x='20' y='20' width='260' height='14' rx='4' fill='%233b82f6'/%3E%3Crect x='20' y='46' width='115' height='54' rx='5' fill='%2360a5fa'/%3E%3Crect x='148' y='46' width='132' height='22' rx='4' fill='%23bfdbfe'/%3E%3Crect x='148' y='78' width='132' height='22' rx='4' fill='%23dbeafe'/%3E%3C/svg%3E" alt="Wireframe graphic of a personal HTML portfolio layout">
+              <div class="card-body">
+                <h3>Personal Portfolio Page</h3>
+                <p>A multi-section portfolio built with semantic HTML5 tags, navigation menu, project cards, and an accessible contact form.</p>
+                <a class="card-link" href="#contact">View Details &rarr;</a>
+              </div>
+            </article>
+          </td>
+          <td>
+            <article class="project-card">
+              <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='120'%3E%3Crect width='300' height='120' fill='%230f766e'/%3E%3Crect x='24' y='22' width='252' height='16' rx='4' fill='%232dd4bf'/%3E%3Ccircle cx='38' cy='60' r='7' fill='%23ccfbf1'/%3E%3Crect x='56' y='54' width='190' height='12' rx='4' fill='%2399f6e4'/%3E%3Ccircle cx='38' cy='86' r='7' fill='%23ccfbf1'/%3E%3Crect x='56' y='80' width='150' height='12' rx='4' fill='%2399f6e4'/%3E%3C/svg%3E" alt="Minimal checklist graphic for a task manager project">
+              <div class="card-body">
+                <h3>Simple Task Checklist</h3>
+                <p>A lightweight HTML layout concept organizing daily tasks into semantic lists with clear headings and accessible controls.</p>
+                <a class="card-link" href="#contact">View Details &rarr;</a>
+              </div>
+            </article>
+          </td>
+          <td>
+            <article class="project-card">
+              <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='120'%3E%3Crect width='300' height='120' fill='%23334155'/%3E%3Crect x='20' y='20' width='260' height='36' rx='5' fill='%23475569'/%3E%3Crect x='34' y='31' width='100' height='14' rx='3' fill='%23f8fafc'/%3E%3Crect x='20' y='68' width='80' height='32' rx='4' fill='%2394a3b8'/%3E%3Crect x='110' y='68' width='80' height='32' rx='4' fill='%2394a3b8'/%3E%3Crect x='200' y='68' width='80' height='32' rx='4' fill='%2394a3b8'/%3E%3C/svg%3E" alt="Abstract three-column landing page mockup graphic">
+              <div class="card-body">
+                <h3>Product Landing Page</h3>
+                <p>A clean single-page mockup featuring a hero banner, three-column feature highlights, and a structured footer.</p>
+                <a class="card-link" href="#contact">View Details &rarr;</a>
+              </div>
+            </article>
+          </td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>Have a question or want to connect? Send a message using the form below.</p>
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email address" aria-describedby="email-error" required>
+          <p id="email-error" class="error-msg" role="alert"></p>
+          <p id="form-success" class="success-msg" role="status"></p>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="3" placeholder="Write your message here..." required></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Manglam Jha. Built with semantic HTML5 for the Web Development Winter Internship.</p>
+    <p><a href="#about">Back to Top</a></p>
+  </footer>
+  <button id="back-to-top" type="button" aria-label="Back to top">↑ Top</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
